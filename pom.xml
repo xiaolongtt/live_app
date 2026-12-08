@@ -14,8 +14,6 @@
     <module>live-app-gateway</module>
     <module>live-app-msg-provider</module>
     <module>live-app-msg-interface</module>
-    <module>live-app-msg-provider</module>
-    <module>live-app-msg-interface</module>
     <module>live-app-account-interface</module>
     <module>live-app-account-provider</module>
     <module>live-app-im-core-server</module>

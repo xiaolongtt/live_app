@@ -19,6 +19,8 @@ import org.example.live.user.api.Vo.Resp.PayProductItemVO;
 import org.example.live.user.api.Vo.Resp.PayProductRespVO;
 import org.example.live.user.api.Vo.Resp.PayProductVO;
 
+import org.springframework.stereotype.Service;
+
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -28,6 +30,7 @@ import java.util.stream.Collectors;
  * @Date 2025/10/22 21:08
  * @注释
  */
+@Service
 public class IBankServiceImpl implements IBankService {
     @DubboReference
     private IPayProductRpc payProductRpc;

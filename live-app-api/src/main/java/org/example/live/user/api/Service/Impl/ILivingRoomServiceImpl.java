@@ -15,7 +15,6 @@ import org.example.live.user.interfaces.IUserRpc;
 import org.example.living.dto.LivingRoomReqDTO;
 import org.example.living.dto.LivingRoomRespDTO;
 import org.example.living.interfaces.ILivingRoomRpc;
-import org.example.living.provider.Dao.Po.LivingRoomPO;
 import org.springframework.stereotype.Service;
 
 /**

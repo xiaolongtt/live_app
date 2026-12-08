@@ -15,6 +15,7 @@ import org.example.live.user.api.Service.IUserLoginService;
 import org.example.live.user.dto.UserLoginDTO;
 import org.example.live.user.interfaces.IUserPhoneRpc;
 import org.springframework.beans.BeanUtils;
+import org.springframework.stereotype.Service;
 
 import java.util.regex.Pattern;
 
@@ -24,10 +25,11 @@ import java.util.regex.Pattern;
  * @Date 2025/10/3 9:56
  * @注释
  */
+@Service
 public class IUserLoginServiceImpl implements IUserLoginService {
 
     //手机号的正则表达式
-    private final String PHONE_REGEX = "/^(?:(?:\\+|00)86)?1(?:(?:3[\\d])|(?:4[5-79])|(?:5[0-35-9])|(?:6[5-7])|(?:7[0-8])|(?:8[\\d])|(?:9[189]))\\d{8}$/";
+    private final String PHONE_REGEX = "^(?:(?:\\+|00)86)?1(?:(?:3[\\d])|(?:4[5-79])|(?:5[0-35-9])|(?:6[5-7])|(?:7[0-8])|(?:8[\\d])|(?:9[189]))\\d{8}$";
 
     @DubboReference
     private IMsgRpc iMsgRpc;

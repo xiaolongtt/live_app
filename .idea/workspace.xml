@@ -5,48 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4837df83-4849-4af5-b803-db299df046a2" name="更改" comment="v1.0">
-      <change afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Service/IBankService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Service/Impl/IBankServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Vo/Req/PayProductReqVO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Vo/Resp/PayProductItemVO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Vo/Resp/PayProductRespVO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Vo/Resp/PayProductVO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/controller/BankController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-api/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-api/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-api/src/main/java/com/example/livebankapi/Controller/PayNotifyController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-api/src/main/java/com/example/livebankapi/Service/IPayNotifyService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-api/src/main/java/com/example/livebankapi/Service/Impl/IPayNotifyServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-api/src/main/java/com/example/livebankapi/Vo/WxPayNotifyVO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-api/src/main/java/com/example/livebankapi/liveBankApiApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-interface/src/main/java/com/example/livebankinterface/Dto/PayOrderDto.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-interface/src/main/java/com/example/livebankinterface/Dto/PayProductDto.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-interface/src/main/java/com/example/livebankinterface/Rpc/IPayOrderRpc.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-interface/src/main/java/com/example/livebankinterface/Rpc/IPayProductRpc.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-interface/src/main/java/com/example/livebankinterface/constants/OrderStatusEnum.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-interface/src/main/java/com/example/livebankinterface/constants/PayChannelEnum.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-interface/src/main/java/com/example/livebankinterface/constants/PayProductTypeEnum.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-interface/src/main/java/com/example/livebankinterface/constants/PaySourceEnum.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/dao/Mapper/PayOrderMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/dao/Mapper/PayProductMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/dao/Mapper/PayTopicMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/dao/Po/PayOrderPO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/dao/Po/PayProductPO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/dao/Po/PayTopicPO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/rpc/PayOrderRpcImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/rpc/PayProductRpcImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/service/IPayOrderService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/service/IPayProductService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/service/IPayTopicService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/service/Impl/PayOrderServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/service/Impl/PayProductServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/service/Impl/PayTopicServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/42f462aa-479a-47c2-9de9-b0d6c48e82f3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/42f462aa-479a-47c2-9de9-b0d6c48e82f3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/live-app-bank-interface/src/main/java/com/example/livebankinterface/constants/AccountTradeRedisKey.java" beforeDir="false" afterPath="$PROJECT_DIR$/live-app-bank-interface/src/main/java/com/example/livebankinterface/constants/liveBankRedisKey.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/service/Impl/QiyuCurrencyAccountServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/live-app-bank-provider/src/main/java/com/example/livebankprovider/service/Impl/QiyuCurrencyAccountServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/expand/yu-like/src/main/java/com/yuyuan/thumb/job/ThumbReconcileJob.java" beforeDir="false" afterPath="$PROJECT_DIR$/expand/yu-like/src/main/java/com/yuyuan/thumb/job/ThumbReconcileJob.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/expand/yu-like/src/main/java/com/yuyuan/thumb/listener/thumb/ThumbConsumer.java" beforeDir="false" afterPath="$PROJECT_DIR$/expand/yu-like/src/main/java/com/yuyuan/thumb/listener/thumb/ThumbConsumer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/expand/yu-like/src/main/java/com/yuyuan/thumb/service/impl/ThumbServiceMQImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/expand/yu-like/src/main/java/com/yuyuan/thumb/service/impl/ThumbServiceMQImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/expand/yu-like/src/main/java/com/yuyuan/thumb/service/impl/ThumbServiceRedisImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/expand/yu-like/src/main/java/com/yuyuan/thumb/service/impl/ThumbServiceRedisImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/live-app-api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/live-app-api/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/ApiWebApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/ApiWebApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Service/Impl/IBankServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Service/Impl/IBankServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Service/Impl/ILivingRoomServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Service/Impl/ILivingRoomServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Service/Impl/IUserLoginServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/live-app-api/src/main/java/org/example/live/user/api/Service/Impl/IUserLoginServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/live-app-live-provider/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/live-app-live-provider/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/live-app-provide/src/main/java/org/example/live/user/provider/Service/Impl/IUserTagServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/live-app-provide/src/main/java/org/example/live/user/provider/Service/Impl/IUserTagServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -78,7 +50,8 @@
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
-        <option name="mavenHome" value="$PROJECT_DIR$/../../apache-maven-3.6.1" />
+        <option name="customMavenHome" value="$PROJECT_DIR$/../../apache-maven-3.6.1" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
         <option name="userSettingsFile" value="D:\apache-maven-3.6.1\conf\settings.xml" />
       </MavenGeneralSettings>
     </option>
@@ -86,47 +59,53 @@
   <component name="MavenRunner">
     <option name="jreName" value="11" />
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="2rhEVLmQwmdw5BDLpEjE2JXGz7C" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "TODO_SCOPE": "所有位置",
-    "WebServerToolWindowFactoryState": "false",
-    "git-widget-placeholder": "main",
-    "import_schema_mapping": "<schema-mapping>\n  <databases>\n    <list>\n      <schema-mapping-item>\n        <source-data-source-id>42f462aa-479a-47c2-9de9-b0d6c48e82f3</source-data-source-id>\n        <source-path>schema/&quot;live-app&quot;</source-path>\n        <target-data-source-id>42f462aa-479a-47c2-9de9-b0d6c48e82f3</target-data-source-id>\n        <target-path>schema/&quot;live-living&quot;</target-path>\n      </schema-mapping-item>\n    </list>\n  </databases>\n</schema-mapping>",
-    "jdk.selected.JAVA_MODULE": "corretto-17",
-    "last_opened_file_path": "D:/idea/live-app/live-app-framework/mq-starter/src/main/resources/META-INF/spring",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "模块",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.29885057",
-    "run.code.analysis.last.selected.profile": "pProject Default",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
-    "spring.configuration.checksum": "41fd5616398acef8cfdfbc0ea3e3262e",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;TODO_SCOPE&quot;: &quot;所有位置&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;import_schema_mapping&quot;: &quot;&lt;schema-mapping&gt;\n  &lt;databases&gt;\n    &lt;list&gt;\n      &lt;schema-mapping-item&gt;\n        &lt;source-data-source-id&gt;42f462aa-479a-47c2-9de9-b0d6c48e82f3&lt;/source-data-source-id&gt;\n        &lt;source-path&gt;schema/&amp;quot;live-app&amp;quot;&lt;/source-path&gt;\n        &lt;target-data-source-id&gt;42f462aa-479a-47c2-9de9-b0d6c48e82f3&lt;/target-data-source-id&gt;\n        &lt;target-path&gt;schema/&amp;quot;live-living&amp;quot;&lt;/target-path&gt;\n      &lt;/schema-mapping-item&gt;\n    &lt;/list&gt;\n  &lt;/databases&gt;\n&lt;/schema-mapping&gt;&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;corretto-17&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/work_learn/java/live_app&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;项目&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.29885057&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;spring.configuration.checksum&quot;: &quot;41fd5616398acef8cfdfbc0ea3e3262e&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mongo",
-      "mysql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mongo&quot;,
+      &quot;mysql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="ReactorSettings">
     <option name="notificationShown" value="true" />
   </component>
@@ -154,7 +133,7 @@
     </option>
   </component>
   <component name="RunManager" selected="HTTP 请求.generated-requests | #13">
-    <configuration name="generated-requests | #13" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/generated-requests.http" index="13" requestIdentifier="#13" runType="运行单个请求">
+    <configuration name="generated-requests | #13" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/generated-requests.http" index="13" runType="运行单个请求">
       <method v="2" />
     </configuration>
     <configuration name="ApiWebApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
@@ -218,6 +197,13 @@
         <item itemvalue="Spring Boot.ApiWebApplication" />
       </list>
     </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
@@ -332,7 +318,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/live-app-interface/src/main/java/org/example/live/user/interfaces/IUserPhoneRpc.java</url>
           <line>19</line>
-          <properties class="org.example.live.user.interfaces.IUserPhoneRpc" method="login">
+          <properties class="org.example.live.user.interfaces.IUserPhoneRpc">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>

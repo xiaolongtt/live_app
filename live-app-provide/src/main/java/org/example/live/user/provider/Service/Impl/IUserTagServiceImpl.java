@@ -15,6 +15,7 @@ import org.springframework.data.redis.serializer.RedisSerializer;
 import org.springframework.stereotype.Service;
 
 import java.nio.charset.StandardCharsets;
+import java.util.concurrent.TimeUnit;
 
 import static org.example.live.user.constants.UserTagFieldNameConstants.*;
 
@@ -69,22 +70,23 @@ public class IUserTagServiceImpl implements IUserTagService {
          * 可以用redis实现一个分布式锁，来保证只有一个线程可以插入数据，保证了数据库的安全。也可以使用Redis的组件Redisson来实现分布式锁。
          * (使用SETNX来实现，向redis中存入一个k-V,如果其他线程还要像里面存入，就会返回false,要记得删除这个k-V和设置过期时间)
          */
-        String setAns = redisTemplate.execute(new RedisCallback<String>() {
-            @Override
-            public String doInRedis(RedisConnection connection) throws DataAccessException {
-                String key = LOCK_NAME + userId;
-                RedisSerializer valueSerializer = redisTemplate.getValueSerializer();
-                RedisSerializer keySerializer = redisTemplate.getKeySerializer();
-                String SetResult = (String) connection.execute("SET",
-                        keySerializer.serialize(key), valueSerializer.serialize("-1"),
-                        "NX".getBytes(StandardCharsets.UTF_8),
-                        "EX".getBytes(StandardCharsets.UTF_8),
-                        "10".getBytes());
-                return SetResult;
-            }
-        });
+        // String setAns = redisTemplate.execute(new RedisCallback<String>() {
+        //     @Override
+        //     public String doInRedis(RedisConnection connection) throws DataAccessException {
+        //         String key = LOCK_NAME + userId;
+        //         RedisSerializer valueSerializer = redisTemplate.getValueSerializer();
+        //         RedisSerializer keySerializer = redisTemplate.getKeySerializer();
+        //         String SetResult = (String) connection.execute("SET",
+        //                 keySerializer.serialize(key), valueSerializer.serialize("-1"),
+        //                 "NX".getBytes(StandardCharsets.UTF_8),
+        //                 "EX".getBytes(StandardCharsets.UTF_8),
+        //                 "10".getBytes());
+        //         return SetResult;
+        //     }
+        // });
+        Boolean setAns=redisTemplate.opsForValue().setIfAbsent(LOCK_NAME + userId, "-1", 10, TimeUnit.SECONDS);
         //没有获取到分布式锁，不用你设置标签了，直接返回false
-        if(!"OK".equals(setAns)){
+        if(!Boolean.TRUE.equals(setAns)){
             return false;
         }
         //获取到分布式锁进行插入操作

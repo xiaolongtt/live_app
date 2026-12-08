@@ -2,6 +2,8 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/expand/yu-like" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/expand/yu-like/_work/live_app" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/live-app-account-interface" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/live-app-account-provider" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/live-app-framework/mq-starter" vcs="Git" />

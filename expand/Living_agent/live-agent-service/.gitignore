@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- uv (when cache / managed-python dirs are redirected into the project) ---
+.uv-cache/
+.uv-python/
+
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Test / coverage ---
+.pytest_cache/
+pytest-cache-files-*/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# --- IDE ---
+.idea/
+.vscode/

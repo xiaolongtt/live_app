@@ -6,6 +6,7 @@ import org.apache.rocketmq.client.exception.MQClientException;
 import org.apache.rocketmq.client.producer.DefaultMQProducer;
 import org.apache.rocketmq.client.producer.MQProducer;
 import org.apache.rocketmq.spring.autoconfigure.RocketMQProperties;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
@@ -22,6 +23,7 @@ import java.util.concurrent.TimeUnit;
  * @注释  生产者配置类
  */
 @Configuration
+@ConditionalOnProperty(prefix = "rocketmq.producer", name = {"name-srv", "group-name"})
 public class RocketMqProducerConfig {
     @Resource
     private RocketMQProducerProperties rocketMQProducerProperties;

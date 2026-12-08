@@ -45,9 +45,9 @@ public class WsImCoreServerStater implements InitializingBean {
 
     //基于netty去启动一个java进程，绑定监听的端口
     public void startApplication() throws InterruptedException {
-        //处理accept事件
+        //处理accept事件,连接线程
         NioEventLoopGroup bossGroup = new NioEventLoopGroup();
-        //处理read&write事件
+        //处理read&write事件，工作线程
         NioEventLoopGroup workerGroup = new NioEventLoopGroup();
         ServerBootstrap bootstrap = new ServerBootstrap();
         bootstrap.group(bossGroup, workerGroup);
